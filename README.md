@@ -5,14 +5,14 @@ These guidelines were inspired by the Game Accessibility Guidelines website: htt
 
 ## Installation
 
-### Godot Asset Library
+### Godot Asset Store & Library
 This package is available as a plugin, meaning it can be added to an existing project. 
 
 ![Package Icon](/addons/gwj_accessibility_scripts/docs/gwj_mascot_80x80.png)  
 
 When editing an existing project:
 
-1.  Go to the `AssetLib` tab.
+1.  Go to the `Asset Store` (or `AssetLib`) tab.
 2.  Search for "GWJ Accessibility Scripts".
 3.  Click on the result to open the plugin details.
 4.  Click to Download.
@@ -100,5 +100,6 @@ Below is a list of resources that help generate colors, list color palettes, or 
 
 ## Links
 [Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/full-list/)  
+[Godot Asset Store](https://store.godotengine.org/asset/maaack/gwj-accessibility-scripts/)  
 [Godot Asset Library](https://godotengine.org/asset-library/asset/3718)  
 [License](/LICENSE.txt)  
