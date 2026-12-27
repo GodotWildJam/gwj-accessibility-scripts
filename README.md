@@ -29,7 +29,9 @@ When editing an existing project:
 
 ## Usage
 
-Instantiate the custom nodes into an option menu scene. 
+Enable GWJ Accessibility Scripts in Project Settings > Plugins. Instantiate the custom nodes into an option menu scene.
+
+Enabling the plugin adds a settings autoload that restores saved volume, mute and input action preferences before the first game scene, even when the options menu has not been opened yet. Custom values stored by Setting Sliders still need to be applied by your game.
 
 ### Volume Sliders
 
