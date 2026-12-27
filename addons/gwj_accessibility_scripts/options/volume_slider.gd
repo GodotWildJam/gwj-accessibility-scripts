@@ -18,7 +18,7 @@ func _ready() -> void:
 	if not feedback_sound_path.is_empty():
 		_feedback_sound = get_node(feedback_sound_path)
 	_bus_index = AudioServer.get_bus_index(bus_name)
-	_original_bus_volume = db_to_linear(AudioServer.get_bus_volume_db(_bus_index))
+	_original_bus_volume = GWJSettingsInitializer.original_bus_volume(bus_name)
 	var config_value = Config.get_config(AUDIO_CONFIG_SECTION, bus_name, 1.0)
 	set_value_no_signal(config_value)
 	_set_volume(config_value)
